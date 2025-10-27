@@ -26,7 +26,7 @@ if (!(Test-Path $cf)) {
 # Start a quick tunnel and capture URL
 $log = Join-Path $PSScriptRoot 'tunnel.log'
 if (Test-Path $log) { Remove-Item $log -Force }
-$cfArgs = @('tunnel','--url','http://localhost:5000','--no-autoupdate','--logfile',$log,'--loglevel','info')
+$cfArgs = @('tunnel','--url','http://127.0.0.1:5000','--no-autoupdate','--logfile',$log,'--loglevel','info')
 $proc = Start-Process -FilePath $cf -ArgumentList $cfArgs -PassThru -WindowStyle Minimized
 
 $public = $null

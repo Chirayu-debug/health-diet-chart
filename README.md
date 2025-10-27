@@ -41,9 +41,21 @@ Initialize and push (first time):
 # In the project folder
 git -c init.defaultBranch=main init
 git add .
-# Commit intentionally left for you to run:
-# git commit -m "Initial commit: Health Diet Chart"
+git commit -m "Initial commit: Health Diet Chart"
 # Create a repo on GitHub named health-diet-chart, then:
-# git remote add origin https://github.com/<YOUR_USERNAME>/health-diet-chart.git
-# git push -u origin main
+git remote add origin https://github.com/<YOUR_USERNAME>/health-diet-chart.git
+git push -u origin main
 ```
+
+## Deploy to Render (permanent link)
+Option A — Blueprint (uses render.yaml):
+1) Sign in at https://render.com and connect your GitHub.
+2) New > Blueprint > Use existing repo > select this repo.
+3) Accept defaults; Render will build and give you a URL like https://health-diet-chart.onrender.com
+
+Option B — Web Service:
+- New > Web Service > pick this repo
+- Runtime: Python
+- Build command: `pip install -r requirements.txt`
+- Start command: `gunicorn app:app`
+- Environment: add `PYTHON_VERSION=3.11.8`
