@@ -1,0 +1,257 @@
+{
+  "diabetes": {
+    "beneficial": [
+      {"name": "Steel-cut oats porridge", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"], "sides": ["Chia seeds", "Blueberries"], "note": "Low GI, high fiber"},
+      {"name": "Greek yogurt bowl", "diet": ["vegetarian"], "meals": ["breakfast", "snack"], "sides": ["Walnuts", "Cinnamon"], "note": "Protein supports glycemic control"},
+      {"name": "Besan chilla (chickpea pancakes)", "diet": ["vegan", "vegetarian"], "meals": ["breakfast", "lunch"], "sides": ["Mint chutney", "Cucumber"], "note": "Low-carb, high protein"},
+      {"name": "Grilled salmon with quinoa", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"], "sides": ["Steamed broccoli"], "note": "Omega-3s support insulin sensitivity"},
+      {"name": "Mixed dal with brown rice", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "sides": ["Green salad"], "note": "Fiber-rich"},
+      {"name": "Stir-fried tofu and veggies", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "sides": ["Sesame seeds"], "note": "Low carb, high protein"},
+      {"name": "Egg omelette with spinach", "diet": ["non_vegetarian"], "meals": ["breakfast"], "sides": ["Tomato"], "note": "Protein-rich"},
+      {"name": "Sprouts salad", "diet": ["vegan", "vegetarian"], "meals": ["snack", "lunch"], "sides": ["Lemon"], "note": "Low calorie"},
+      {"name": "Apple with peanut butter", "diet": ["vegan", "vegetarian"], "meals": ["snack"], "note": "Fiber + fat for satiety"},
+      {"name": "Ragi dosa + sambar", "diet": ["vegan", "vegetarian"], "meals": ["breakfast", "dinner"], "note": "Low GI millet"},
+      {"name": "Dhokla (steamed besan)", "diet": ["vegan", "vegetarian"], "meals": ["breakfast", "snack"], "note": "Low oil, protein"},
+      {"name": "Baingan bharta + jowar roti", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "note": "Fiber-rich, low GI"},
+      {"name": "Tandoori chicken + salad", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"], "note": "Low carb, lean protein"},
+      {"name": "Karela (bitter gourd) stir-fry", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "note": "Traditionally used for sugar control"}
+    ],
+    "avoid": ["Sugary drinks", "Refined flour (maida)", "Candy/desserts", "Deep-fried foods"]
+  },
+  "hypertension": {
+    "beneficial": [
+      {"name": "Banana + flax smoothie", "diet": ["vegan", "vegetarian"], "meals": ["breakfast", "snack"], "note": "Potassium & omega-3s"},
+      {"name": "Oat idli", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"], "sides": ["Sambar"], "note": "Low sodium"},
+      {"name": "Grilled chicken with sweet potato", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"], "sides": ["Green beans"], "note": "Lean protein"},
+      {"name": "Rajma (kidney beans) bowl", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "sides": ["Brown rice"], "note": "Magnesium-rich"},
+      {"name": "Quinoa chana salad", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner", "snack"], "sides": ["Olive oil"], "note": "DASH-like"},
+      {"name": "Dahi (curd) with cucumber", "diet": ["vegetarian"], "meals": ["snack"], "note": "Potassium & calcium"},
+      {"name": "Vegetable poha (low salt)", "diet": ["vegetarian", "vegan"], "meals": ["breakfast"], "note": "Add lemon, herbs"},
+      {"name": "Millet upma (low salt)", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"], "note": "Replace rava with millet"},
+      {"name": "Curd rice (low salt)", "diet": ["vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Lauki chana dal (low oil)", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Steamed fish with lemon", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"], "note": "Minimal salt"}
+    ],
+    "avoid": ["High-sodium pickles", "Processed meats", "Instant noodles", "Excess salt"]
+  },
+  "hyperlipidemia": {
+    "beneficial": [
+      {"name": "Avocado toast on whole grain", "diet": ["vegan", "vegetarian"], "meals": ["breakfast", "snack"], "note": "Healthy fats"},
+      {"name": "Baked fish with asparagus", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"], "note": "Omega-3s"},
+      {"name": "Chana masala with millet roti", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "note": "Soluble fiber"},
+      {"name": "Tofu veggie stir-fry", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "note": "Plant protein"},
+      {"name": "Mixed nuts (almond, walnut)", "diet": ["vegan", "vegetarian"], "meals": ["snack"], "note": "Lipid-friendly"},
+      {"name": "Masoor dal tadka (low oil)", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Oats chilla + mint chutney", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"]},
+      {"name": "Rajgira (amaranth) roti + dal", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Tandoori fish tikka + salad", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Palak chole (low oil)", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]}
+    ],
+    "avoid": ["Trans fats", "Fried fast food", "Excess butter/cream"]
+  },
+  "gerd": {
+    "beneficial": [
+      {"name": "Overnight oats with banana", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"], "note": "Gentle on stomach"},
+      {"name": "Steamed rice with lentil soup", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "note": "Low fat"},
+      {"name": "Baked chicken and zucchini", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"], "note": "Lean protein"},
+      {"name": "Ginger tea with crackers", "diet": ["vegan", "vegetarian"], "meals": ["snack"], "note": "Soothing"},
+      {"name": "Plain yogurt with oatmeal", "diet": ["vegetarian"], "meals": ["snack", "breakfast"], "note": "Probiotic"},
+      {"name": "Moong dal khichdi (plain)", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Idli + mild coconut chutney", "diet": ["vegetarian", "vegan"], "meals": ["breakfast"]},
+      {"name": "Curd rice (mild)", "diet": ["vegetarian"], "meals": ["dinner"]},
+      {"name": "Lauki soup", "diet": ["vegan", "vegetarian"], "meals": ["snack", "dinner"]},
+      {"name": "Steamed fish + zucchini (light spice)", "diet": ["non_vegetarian"], "meals": ["dinner"]}
+    ],
+    "avoid": ["Spicy foods", "Citrus", "Tomato-based sauces", "Chocolate", "Coffee"]
+  },
+  "anemia": {
+    "beneficial": [
+      {"name": "Spinach dal with lemon", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "note": "Iron + vitamin C"},
+      {"name": "Beetroot salad", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "snack"], "note": "Folate"},
+      {"name": "Chicken liver masala (moderation)", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"], "note": "Heme iron"},
+      {"name": "Jaggery roasted chana", "diet": ["vegan", "vegetarian"], "meals": ["snack"], "note": "Iron"},
+      {"name": "Tofu bhurji with roti", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Palak chole + lemon", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "note": "Vitamin C enhances iron"},
+      {"name": "Methi thepla (multigrain) + curd", "diet": ["vegetarian"], "meals": ["breakfast", "lunch"]},
+      {"name": "Dates & nuts", "diet": ["vegan", "vegetarian"], "meals": ["snack"]},
+      {"name": "Bajra khichdi", "diet": ["vegan", "vegetarian"], "meals": ["dinner"]},
+      {"name": "Til (sesame) jaggery chikki", "diet": ["vegan", "vegetarian"], "meals": ["snack"]}
+    ],
+    "avoid": ["Excess tea/coffee with meals", "High-calcium foods with iron meals"]
+  },
+  "arthritis": {
+    "beneficial": [
+      {"name": "Oats + berries + walnuts", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"], "note": "Anti-inflammatory"},
+      {"name": "Turmeric lentil soup", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "note": "Curcumin"},
+      {"name": "Grilled mackerel with greens", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"], "note": "Omega-3s"},
+      {"name": "Paneer tikka with salad", "diet": ["vegetarian"], "meals": ["lunch", "dinner"], "note": "Protein"},
+      {"name": "Mixed veggie quinoa bowl", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Golden milk (haldi) or turmeric almond milk", "diet": ["vegetarian", "vegan"], "meals": ["snack"]},
+      {"name": "Methi dal + red rice", "diet": ["vegan", "vegetarian"], "meals": ["lunch"]},
+      {"name": "Sardines/tuna (grilled) + salad", "diet": ["non_vegetarian"], "meals": ["dinner"]},
+      {"name": "Bhindi (okra) stir-fry (low oil)", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]}
+    ],
+    "avoid": ["Processed sugar", "Excess red meat", "Deep-fried foods"]
+  },
+  "pcos": {
+    "beneficial": [
+      {"name": "Overnight oats + chia", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"], "note": "Low GI, fiber-rich"},
+      {"name": "Chickpea quinoa salad", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "note": "Plant protein"},
+      {"name": "Grilled chicken with veggies", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"], "note": "Lean protein"},
+      {"name": "Greek yogurt + seeds", "diet": ["vegetarian"], "meals": ["breakfast", "snack"], "note": "Protein + healthy fats"},
+      {"name": "Tofu stir-fry", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "note": "Low refined carbs"},
+      {"name": "Sprouted moong chaat (no sev)", "diet": ["vegan", "vegetarian"], "meals": ["snack", "lunch"]},
+      {"name": "Ragi dosa + chutney", "diet": ["vegan", "vegetarian"], "meals": ["breakfast", "dinner"]},
+      {"name": "Paneer tikka salad", "diet": ["vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Egg bhurji + multigrain roti", "diet": ["non_vegetarian"], "meals": ["breakfast", "lunch"]}
+    ],
+    "avoid": ["Sugary drinks", "Refined carbs", "Trans fats", "Highly processed snacks"]
+  },
+  "hypothyroidism": {
+    "beneficial": [
+      {"name": "Idli with sambar", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"], "note": "Gentle, iodized salt in cooking"},
+      {"name": "Eggs + spinach", "diet": ["non_vegetarian"], "meals": ["breakfast", "lunch"], "note": "Selenium, protein"},
+      {"name": "Moong dal khichdi", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "note": "Easy to digest"},
+      {"name": "Yogurt with nuts", "diet": ["vegetarian"], "meals": ["snack"], "note": "Calcium, protein"},
+      {"name": "Tofu & veggie bowl", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Lemon rice (iodized salt)", "diet": ["vegan", "vegetarian"], "meals": ["lunch"]},
+      {"name": "Milk/fortified plant milk + ragi ladoo (small)", "diet": ["vegetarian", "vegan"], "meals": ["snack"]}
+    ],
+    "avoid": ["Excess soy", "Raw cruciferous veg in excess", "Iron/Calcium supplements near medication"]
+  },
+  "ckd": {
+    "beneficial": [
+      {"name": "Bottle gourd (lauki) sabzi + rice", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "note": "Low sodium focus"},
+      {"name": "Egg white omelette", "diet": ["non_vegetarian"], "meals": ["breakfast"], "note": "Lean protein"},
+      {"name": "Tofu & beans sprout salad (moderation)", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "snack"], "note": "Light, low-salt"},
+      {"name": "Rice with moong dal (small portion)", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Grilled fish/chicken (small portion)", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Lauki soup (no added salt)", "diet": ["vegan", "vegetarian"], "meals": ["snack"]},
+      {"name": "Tinda/tori (ridge gourd) curry (low salt)", "diet": ["vegan", "vegetarian"], "meals": ["lunch"]},
+      {"name": "Cauliflower rice + light dal", "diet": ["vegan", "vegetarian"], "meals": ["dinner"]}
+    ],
+    "avoid": ["High-sodium foods", "Processed meats", "Cola/soft drinks", "Packaged salty snacks"]
+  },
+  "celiac": {
+    "beneficial": [
+      {"name": "Besan chilla", "diet": ["vegan", "vegetarian"], "meals": ["breakfast", "lunch"], "note": "Naturally gluten-free"},
+      {"name": "Rice bowl with dal & salad", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Millet roti + sabzi", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Quinoa veggie salad", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "snack"]},
+      {"name": "Grilled chicken + veggies", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Bajra roti + dal", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Jowar roti + sabzi", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Makki ki roti + saag (mild)", "diet": ["vegan", "vegetarian"], "meals": ["dinner"]},
+      {"name": "Poha + peanuts", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"]}
+    ],
+    "avoid": ["Wheat", "Barley", "Rye", "Semolina (sooji)", "Maida"]
+  },
+  "ibs": {
+    "beneficial": [
+      {"name": "Rice congee", "diet": ["vegan", "vegetarian"], "meals": ["breakfast", "dinner"], "note": "Low-FODMAP style"},
+      {"name": "Oats (small portion) + banana (firm)", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"], "note": "Gentle fiber"},
+      {"name": "Eggs + spinach wrap (gluten-free)", "diet": ["non_vegetarian"], "meals": ["lunch"], "note": "Protein"},
+      {"name": "Tofu & carrot-cucumber salad", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "snack"]},
+      {"name": "Peppermint tea + crackers", "diet": ["vegan", "vegetarian"], "meals": ["snack"]},
+      {"name": "Plain dosa + coconut chutney (small)", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"]},
+      {"name": "Carrot poriyal + rice", "diet": ["vegan", "vegetarian"], "meals": ["lunch"]},
+      {"name": "Chicken clear soup (mild)", "diet": ["non_vegetarian"], "meals": ["snack", "dinner"]}
+    ],
+    "avoid": ["Onion & garlic (for many)", "Beans/lentils (large portions)", "High-lactose dairy", "Certain fruits high in FODMAPs"]
+  },
+  "gout": {
+    "beneficial": [
+      {"name": "Cherries bowl", "diet": ["vegan", "vegetarian"], "meals": ["snack"], "note": "Uric acid friendly"},
+      {"name": "Low-fat yogurt + oats", "diet": ["vegetarian"], "meals": ["breakfast", "snack"]},
+      {"name": "Vegetable khichdi", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Egg curry (light)", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Mixed greens salad + olive oil", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "snack"]},
+      {"name": "Paneer bhurji (low fat) + roti", "diet": ["vegetarian"], "meals": ["lunch"]},
+      {"name": "Watermelon + nuts", "diet": ["vegan", "vegetarian"], "meals": ["snack"]}
+    ],
+    "avoid": ["Organ meats", "Certain fish (anchovies, sardines)", "Beer", "High-fructose drinks"]
+  },
+  "nafld": {
+    "beneficial": [
+      {"name": "Oats + walnuts + berries", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"], "note": "Liver-friendly"},
+      {"name": "Dal + salad + millet roti", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Grilled fish + greens", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Chickpea & veggie bowl", "diet": ["vegan", "vegetarian"], "meals": ["lunch"]},
+      {"name": "Green tea + fruit", "diet": ["vegan", "vegetarian"], "meals": ["snack"]},
+      {"name": "Karela (bitter gourd) stir-fry (low oil)", "diet": ["vegan", "vegetarian"], "meals": ["lunch"]},
+      {"name": "Sprouts + veggie salad", "diet": ["vegan", "vegetarian"], "meals": ["snack", "lunch"]}
+    ],
+    "avoid": ["Sugary beverages", "Refined carbs", "Excess alcohol", "Fried foods"]
+  },
+  "migraine": {
+    "beneficial": [
+      {"name": "Quinoa + spinach bowl", "diet": ["vegan", "vegetarian"], "meals": ["lunch"], "note": "Magnesium-rich"},
+      {"name": "Eggs + whole grain toast", "diet": ["non_vegetarian"], "meals": ["breakfast"]},
+      {"name": "Greek yogurt + almonds", "diet": ["vegetarian"], "meals": ["snack"]},
+      {"name": "Ginger tea", "diet": ["vegan", "vegetarian"], "meals": ["snack"]},
+      {"name": "Baked fish + veggies", "diet": ["non_vegetarian"], "meals": ["dinner"]},
+      {"name": "Moong dal khichdi (mild)", "diet": ["vegan", "vegetarian"], "meals": ["dinner"]},
+      {"name": "Vegetable upma (mild)", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"]},
+      {"name": "Sweet potato chaat (no chili)", "diet": ["vegan", "vegetarian"], "meals": ["snack"]}
+    ],
+    "avoid": ["Aged cheeses", "Processed meats (nitrites)", "Red wine", "Chocolate", "MSG (for some)"]
+  },
+  "osteoporosis": {
+    "beneficial": [
+      {"name": "Yogurt parfait + seeds", "diet": ["vegetarian"], "meals": ["breakfast", "snack"], "note": "Calcium & vitamin D (if fortified)"},
+      {"name": "Tofu stir-fry + bok choy", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Sardines on whole grain toast", "diet": ["non_vegetarian"], "meals": ["lunch"], "note": "Calcium + vitamin D"},
+      {"name": "Sesame (til) chutney + millet roti", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Spinach dal + lemon", "diet": ["vegan", "vegetarian"], "meals": ["dinner"], "note": "Vitamin C aids absorption"},
+      {"name": "Ragi dosa + coconut chutney", "diet": ["vegan", "vegetarian"], "meals": ["breakfast", "dinner"]},
+      {"name": "Moringa (drumstick leaves) dal", "diet": ["vegan", "vegetarian"], "meals": ["lunch"]},
+      {"name": "Rajgira (amaranth) laddoo (small)", "diet": ["vegan", "vegetarian"], "meals": ["snack"]}
+    ],
+    "avoid": ["Excess salt", "Cola/soft drinks", "Excessive caffeine"]
+  },
+  "slip_disc": {
+    "beneficial": [
+      {"name": "Oats + berries + walnuts", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"], "note": "Anti-inflammatory"},
+      {"name": "Turmeric ginger lentil soup", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "note": "Curcumin may help inflammation"},
+      {"name": "Grilled salmon/chicken + greens", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"], "note": "Protein for tissue repair"},
+      {"name": "Tofu & veggie quinoa bowl", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"], "note": "Complete protein"},
+      {"name": "Citrus fruit + almonds", "diet": ["vegan", "vegetarian"], "meals": ["snack"], "note": "Vitamin C for collagen"},
+      {"name": "Dal + veggie brown rice bowl", "diet": ["vegan", "vegetarian"], "meals": ["lunch"]}
+    ],
+    "avoid": ["Deep-fried foods", "Excess sugar", "Excess alcohol", "Very spicy trigger foods"]
+  },
+  "weak_bones": {
+    "beneficial": [
+      {"name": "Ragi (finger millet) porridge", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"], "note": "Calcium-rich"},
+      {"name": "Paneer bhurji + salad", "diet": ["vegetarian"], "meals": ["lunch", "dinner"], "note": "Protein + calcium"},
+      {"name": "Sardine curry + rice", "diet": ["non_vegetarian"], "meals": ["lunch"], "note": "Calcium + vitamin D"},
+      {"name": "Tofu stir-fry + sesame seeds", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Fortified plant milk + banana", "diet": ["vegan", "vegetarian"], "meals": ["breakfast", "snack"], "note": "Fortified calcium & vitamin D"},
+      {"name": "Bajra roti + palak dal", "diet": ["vegan", "vegetarian"], "meals": ["dinner"]}
+    ],
+    "avoid": ["Excess salt", "Cola/soft drinks", "Excessive caffeine"]
+  },
+  "cancer_support": {
+    "beneficial": [
+      {"name": "High-protein smoothie (yogurt/tofu + berries)", "diet": ["vegetarian", "vegan"], "meals": ["breakfast", "snack"], "note": "Easy calories & protein"},
+      {"name": "Moong dal khichdi + ghee (small)", "diet": ["vegetarian", "vegan"], "meals": ["lunch", "dinner"], "note": "Gentle on stomach"},
+      {"name": "Grilled fish/chicken + veggies", "diet": ["non_vegetarian"], "meals": ["lunch", "dinner"], "note": "Lean protein"},
+      {"name": "Tofu & veggie stir-fry + rice", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Soup (pumpkin/tomato) + whole grain toast", "diet": ["vegan", "vegetarian"], "meals": ["dinner", "snack"]},
+      {"name": "Dalia (broken wheat) upma (if tolerated)", "diet": ["vegetarian"], "meals": ["breakfast"], "note": "Easy calories"},
+      {"name": "Coconut water + banana", "diet": ["vegan", "vegetarian"], "meals": ["snack"]}
+    ],
+    "avoid": ["Processed meats", "Excess added sugar", "Excess alcohol", "Very spicy/irritant foods if sensitive"]
+  },
+  "thyroid": {
+    "beneficial": [
+      {"name": "Idli/dosa + sambar (iodized salt)", "diet": ["vegan", "vegetarian"], "meals": ["breakfast"], "note": "Use iodized salt"},
+      {"name": "Eggs + spinach", "diet": ["non_vegetarian"], "meals": ["breakfast", "lunch"], "note": "Selenium & protein"},
+      {"name": "Tofu & veggie bowl", "diet": ["vegan", "vegetarian"], "meals": ["lunch", "dinner"]},
+      {"name": "Greek yogurt + fruit", "diet": ["vegetarian"], "meals": ["snack"]},
+      {"name": "Brazil nuts (1-2) + fruit", "diet": ["vegan", "vegetarian"], "meals": ["snack"], "note": "Selenium"},
+      {"name": "Vegetable dalia (iodized salt)", "diet": ["vegetarian"], "meals": ["breakfast"]}
+    ],
+    "avoid": ["Excess soy", "Large amounts of raw cruciferous veg", "Iron/Calcium supplements near medication"]
+  }
+}

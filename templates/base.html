@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Health Diet Planner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  </head>
+  <body>
+    <header>
+      <h1>Health Diet Planner</h1>
+      <p class="subtitle">Generate a 7-day meal plan tailored to a condition and diet preference.</p>
+    </header>
+
+    <main>
+      {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+      <p class="disclaimer">Informational only, not medical advice. Consult a qualified professional for personalized guidance.</p>
+    </footer>
+  </body>
+</html>

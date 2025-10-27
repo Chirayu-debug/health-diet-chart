@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <section class="card">
+    <h2>7-day plan for {{ plan.disease|capitalize }} ({{ plan.diet|diet_label }})</h2>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Breakfast</th>
+            <th>Lunch</th>
+            <th>Snack</th>
+            <th>Dinner</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for day in plan.week %}
+            <tr>
+              <td>{{ day.day }}</td>
+              {% for m in ["breakfast", "lunch", "snack", "dinner"] %}
+                {% set meal = day.meals[m] %}
+                <td>
+                  <div class="meal">
+                    <div class="meal-name">{{ meal.name }}</div>
+                    {% if meal.sides %}
+                      <div class="sides">with {{ meal.sides | join(', ') }}</div>
+                    {% endif %}
+                    {% if meal.note %}
+                      <div class="note">{{ meal.note }}</div>
+                    {% endif %}
+                  </div>
+                </td>
+              {% endfor %}
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>Foods to avoid</h3>
+    <ul class="avoid-list">
+      {% for item in plan.avoid %}
+        <li>{{ item }}</li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="card">
+    <h3>Shopping list</h3>
+    <ul class="shopping-list">
+      {% for row in plan.shopping_list %}
+        <li><span class="item">{{ row.item }}</span><span class="qty">x{{ row.count }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <p><a href="/">← Create another plan</a></p>
+{% endblock %}

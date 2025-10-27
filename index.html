@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Disease‑aware Diet Planner</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="container">
+      <h1>Disease‑aware Diet Planner</h1>
+      <p class="disclaimer">Educational use only. Not medical advice. Consult your clinician for personalized guidance.</p>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Your details</h2>
+        <form id="planner-form">
+          <div class="field">
+            <label for="diseases">Diseases/conditions</label>
+            <select id="diseases" name="diseases" multiple size="8" aria-describedby="disease-help"></select>
+            <small id="disease-help">Hold Ctrl/⌘ to select multiple.</small>
+          </div>
+
+          <div class="field">
+            <span class="label">Diet preference</span>
+            <label><input type="radio" name="diet" value="vegan" /> Vegan</label>
+            <label><input type="radio" name="diet" value="vegetarian" checked /> Vegetarian</label>
+            <label><input type="radio" name="diet" value="nonveg" /> Non‑veg</label>
+            <label><input type="radio" name="diet" value="mixed" /> Mixed (veg + non‑veg)</label>
+          </div>
+
+          <div class="field">
+            <label for="days">Days to plan</label>
+            <select id="days" name="days">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3" selected>3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="exclude">Exclude items (comma‑separated)</label>
+            <input id="exclude" name="exclude" type="text" placeholder="e.g., peanuts, milk" />
+          </div>
+
+          <div class="actions">
+            <button type="submit" class="primary">Generate plan</button>
+            <button type="button" id="clearBtn" class="secondary">Clear</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="relief" class="card hidden">
+        <h2>Relief foods and tips</h2>
+        <ul id="relief-list"></ul>
+      </section>
+
+      <section id="plan" class="card hidden">
+        <div class="header-row">
+          <h2>Diet plan</h2>
+          <div>
+            <button id="printBtn" class="secondary">Print / Save as PDF</button>
+          </div>
+        </div>
+        <div id="plan-content"></div>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <small>Built for demonstration. Always tailor plans with a registered dietitian for specific medical needs.</small>
+    </footer>
+
+    <script src="./data/data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

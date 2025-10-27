@@ -1,0 +1,30 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+ENV/
+venv/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local executables/logs
+cloudflared.exe
+*.log
+
+tunnel.log
+
+# Env/config
+.env
+*.sqlite*
+
+# Python packaging
+build/
+dist/
+*.egg-info/

@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <section class="card">
+    <h2>Create your plan</h2>
+    {% if error %}
+      <div class="alert">{{ error }}</div>
+    {% endif %}
+    <form method="post">
+      <div class="form-row">
+        <label for="disease">Condition</label>
+        <select id="disease" name="disease" required>
+          <option value="" disabled selected>Select a condition</option>
+          {% for d in diseases %}
+            <option value="{{ d }}">{{ d|capitalize }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="diet">Diet preference</label>
+        <select id="diet" name="diet">
+          {% for key, label in diets.items() %}
+            <option value="{{ key }}">{{ label }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit">Generate 7-day Plan</button>
+      </div>
+    </form>
+  </section>
+
+  <section class="help">
+    <p>Supports vegan, vegetarian, non-vegetarian, or any combination. Foods are chosen from curated lists that may help with each condition and excludes common triggers.</p>
+  </section>
+{% endblock %}
