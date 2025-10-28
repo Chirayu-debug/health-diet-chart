@@ -1,0 +1,31 @@
+name: Build PDFs for Reports
+
+on:
+  push:
+    paths:
+      - 'reports/*.md'
+      - '.github/workflows/build-pdfs.yml'
+
+jobs:
+  build-pdfs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install pandoc and wkhtmltopdf
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc wkhtmltopdf
+      - name: Generate PDFs
+        run: |
+          mkdir -p reports/pdf
+          shopt -s nullglob
+          for f in reports/*_final.md reports/*_report_final.md; do
+            bn=$(basename "$f" .md)
+            pandoc -s -f gfm --pdf-engine=wkhtmltopdf -o "reports/pdf/${bn}.pdf" "$f"
+          done
+      - name: Commit PDFs
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "CI: build PDFs for reports"
+          file_pattern: reports/pdf/*.pdf
